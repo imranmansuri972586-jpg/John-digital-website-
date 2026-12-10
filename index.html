@@ -5431,6 +5431,16 @@ loadRrweb();
       initAnimations();
       restartTestiAutoplay();
     });
-  </script>
+        <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    setTimeout(function () {
+      var p = document.getElementById("preloader");
+      if (p) {
+        p.classList.add("done");
+        p.style.display = "none";
+      }
+    }, 1500);
+  });
+</script>
 </body>
 </html>
